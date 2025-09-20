@@ -1,0 +1,556 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		AAE7F97D2E7E5FFA00E59251 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AAE7F9612E7E5FF900E59251 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AAE7F9682E7E5FF900E59251;
+			remoteInfo = friction;
+		};
+		AAE7F9872E7E5FFA00E59251 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AAE7F9612E7E5FF900E59251 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AAE7F9682E7E5FF900E59251;
+			remoteInfo = friction;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AAE7F9692E7E5FF900E59251 /* friction.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = friction.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAE7F97C2E7E5FFA00E59251 /* frictionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = frictionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAE7F9862E7E5FFA00E59251 /* frictionUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = frictionUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AAE7F96B2E7E5FF900E59251 /* friction */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = friction;
+			sourceTree = "<group>";
+		};
+		AAE7F97F2E7E5FFA00E59251 /* frictionTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = frictionTests;
+			sourceTree = "<group>";
+		};
+		AAE7F9892E7E5FFA00E59251 /* frictionUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = frictionUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AAE7F9662E7E5FF900E59251 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE7F9792E7E5FFA00E59251 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE7F9832E7E5FFA00E59251 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AAE7F9602E7E5FF900E59251 = {
+			isa = PBXGroup;
+			children = (
+				AAE7F96B2E7E5FF900E59251 /* friction */,
+				AAE7F97F2E7E5FFA00E59251 /* frictionTests */,
+				AAE7F9892E7E5FFA00E59251 /* frictionUITests */,
+				AAE7F96A2E7E5FF900E59251 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AAE7F96A2E7E5FF900E59251 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AAE7F9692E7E5FF900E59251 /* friction.app */,
+				AAE7F97C2E7E5FFA00E59251 /* frictionTests.xctest */,
+				AAE7F9862E7E5FFA00E59251 /* frictionUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AAE7F9682E7E5FF900E59251 /* friction */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAE7F9902E7E5FFA00E59251 /* Build configuration list for PBXNativeTarget "friction" */;
+			buildPhases = (
+				AAE7F9652E7E5FF900E59251 /* Sources */,
+				AAE7F9662E7E5FF900E59251 /* Frameworks */,
+				AAE7F9672E7E5FF900E59251 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AAE7F96B2E7E5FF900E59251 /* friction */,
+			);
+			name = friction;
+			packageProductDependencies = (
+			);
+			productName = friction;
+			productReference = AAE7F9692E7E5FF900E59251 /* friction.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AAE7F97B2E7E5FFA00E59251 /* frictionTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAE7F9932E7E5FFA00E59251 /* Build configuration list for PBXNativeTarget "frictionTests" */;
+			buildPhases = (
+				AAE7F9782E7E5FFA00E59251 /* Sources */,
+				AAE7F9792E7E5FFA00E59251 /* Frameworks */,
+				AAE7F97A2E7E5FFA00E59251 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AAE7F97E2E7E5FFA00E59251 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AAE7F97F2E7E5FFA00E59251 /* frictionTests */,
+			);
+			name = frictionTests;
+			packageProductDependencies = (
+			);
+			productName = frictionTests;
+			productReference = AAE7F97C2E7E5FFA00E59251 /* frictionTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AAE7F9852E7E5FFA00E59251 /* frictionUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAE7F9962E7E5FFA00E59251 /* Build configuration list for PBXNativeTarget "frictionUITests" */;
+			buildPhases = (
+				AAE7F9822E7E5FFA00E59251 /* Sources */,
+				AAE7F9832E7E5FFA00E59251 /* Frameworks */,
+				AAE7F9842E7E5FFA00E59251 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AAE7F9882E7E5FFA00E59251 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AAE7F9892E7E5FFA00E59251 /* frictionUITests */,
+			);
+			name = frictionUITests;
+			packageProductDependencies = (
+			);
+			productName = frictionUITests;
+			productReference = AAE7F9862E7E5FFA00E59251 /* frictionUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAE7F9612E7E5FF900E59251 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					AAE7F9682E7E5FF900E59251 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					AAE7F97B2E7E5FFA00E59251 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = AAE7F9682E7E5FF900E59251;
+					};
+					AAE7F9852E7E5FFA00E59251 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = AAE7F9682E7E5FF900E59251;
+					};
+				};
+			};
+			buildConfigurationList = AAE7F9642E7E5FF900E59251 /* Build configuration list for PBXProject "friction" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AAE7F9602E7E5FF900E59251;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AAE7F96A2E7E5FF900E59251 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AAE7F9682E7E5FF900E59251 /* friction */,
+				AAE7F97B2E7E5FFA00E59251 /* frictionTests */,
+				AAE7F9852E7E5FFA00E59251 /* frictionUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AAE7F9672E7E5FF900E59251 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE7F97A2E7E5FFA00E59251 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE7F9842E7E5FFA00E59251 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AAE7F9652E7E5FF900E59251 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE7F9782E7E5FFA00E59251 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE7F9822E7E5FFA00E59251 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AAE7F97E2E7E5FFA00E59251 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AAE7F9682E7E5FF900E59251 /* friction */;
+			targetProxy = AAE7F97D2E7E5FFA00E59251 /* PBXContainerItemProxy */;
+		};
+		AAE7F9882E7E5FFA00E59251 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AAE7F9682E7E5FF900E59251 /* friction */;
+			targetProxy = AAE7F9872E7E5FFA00E59251 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AAE7F98E2E7E5FFA00E59251 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AAE7F98F2E7E5FFA00E59251 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AAE7F9912E7E5FFA00E59251 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = friction/friction.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"friction/Preview Content\"";
+				DEVELOPMENT_TEAM = ZWATH6M5JS;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.sdsa.friction;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AAE7F9922E7E5FFA00E59251 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = friction/friction.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"friction/Preview Content\"";
+				DEVELOPMENT_TEAM = ZWATH6M5JS;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.sdsa.friction;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AAE7F9942E7E5FFA00E59251 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZWATH6M5JS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.sdsa.frictionTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/friction.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/friction";
+			};
+			name = Debug;
+		};
+		AAE7F9952E7E5FFA00E59251 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZWATH6M5JS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.sdsa.frictionTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/friction.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/friction";
+			};
+			name = Release;
+		};
+		AAE7F9972E7E5FFA00E59251 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZWATH6M5JS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.sdsa.frictionUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = friction;
+			};
+			name = Debug;
+		};
+		AAE7F9982E7E5FFA00E59251 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZWATH6M5JS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.sdsa.frictionUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = friction;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AAE7F9642E7E5FF900E59251 /* Build configuration list for PBXProject "friction" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAE7F98E2E7E5FFA00E59251 /* Debug */,
+				AAE7F98F2E7E5FFA00E59251 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAE7F9902E7E5FFA00E59251 /* Build configuration list for PBXNativeTarget "friction" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAE7F9912E7E5FFA00E59251 /* Debug */,
+				AAE7F9922E7E5FFA00E59251 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAE7F9932E7E5FFA00E59251 /* Build configuration list for PBXNativeTarget "frictionTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAE7F9942E7E5FFA00E59251 /* Debug */,
+				AAE7F9952E7E5FFA00E59251 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAE7F9962E7E5FFA00E59251 /* Build configuration list for PBXNativeTarget "frictionUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAE7F9972E7E5FFA00E59251 /* Debug */,
+				AAE7F9982E7E5FFA00E59251 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AAE7F9612E7E5FF900E59251 /* Project object */;
+}
